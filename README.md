@@ -1,59 +1,99 @@
 # EcomWebApp
 
+Une application e-commerce complète développée avec Angular pour la gestion de produits, clients et factures.
+
+## 📸 Captures d'écran
+
+### Gestion des produits
+![Liste des produits](screenshots/products.png)
+*Interface de gestion des produits avec fonctionnalités CRUD*
+
+### Gestion des clients
+![Liste des clients](screenshots/customer.png)
+*Module de gestion des clients et leurs informations*
+
+### Factures
+![Liste des factures](screenshots/bills.png)
+*Vue d'ensemble des factures générées*
+
+### Détails de facture
+![Détails facture](screenshots/bills-details.png)
+*Vue détaillée d'une facture avec lignes de produits*
+
+---
+
+## 🚀 Démarrage rapide
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.19.
 
-## Development server
+### Serveur de développement
 
-To start a local development server, run:
+Pour démarrer un serveur local de développement, exécutez :
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Une fois le serveur démarré, ouvrez votre navigateur et naviguez vers `http://localhost:4200/`. L'application se rechargera automatiquement lorsque vous modifierez les fichiers source.
 
-## Code scaffolding
+## 🛠️ Génération de code
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Angular CLI inclut des outils puissants de génération de code. Pour générer un nouveau composant, exécutez :
 
 ```bash
 ng generate component component-name
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Pour une liste complète des schémas disponibles (tels que `components`, `directives`, ou `pipes`), exécutez :
 
 ```bash
 ng generate --help
 ```
 
-## Building
+## 📦 Build
 
-To build the project run:
+Pour construire le projet, exécutez :
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Cela compilera votre projet et stockera les artefacts de build dans le répertoire `dist/`. Par défaut, le build de production optimise votre application pour la performance et la vitesse.
 
-## Running unit tests
+## 🧪 Tests unitaires
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Pour exécuter les tests unitaires avec le test runner [Karma](https://karma-runner.github.io), utilisez la commande suivante :
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## 🔍 Tests end-to-end
 
-For end-to-end (e2e) testing, run:
+Pour les tests end-to-end (e2e), exécutez :
 
 ```bash
 ng e2e
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Angular CLI n'inclut pas de framework de test end-to-end par défaut. Vous pouvez choisir celui qui correspond à vos besoins.
 
-## Additional Resources
+## 📁 Structure du projet
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```
+EcomWebApp/
+├── screenshots/          # Captures d'écran de l'application
+│   ├── products.png
+│   ├── customer.png
+│   ├── bills.png
+│   └── bill-details.png
+├── src/
+│   ├── app/
+│   ├── assets/
+│   └── ...
+└── ...
+```
+
+## 📚 Ressources additionnelles
+
+Pour plus d'informations sur l'utilisation d'Angular CLI, y compris les références de commandes détaillées, visitez la page [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli).
